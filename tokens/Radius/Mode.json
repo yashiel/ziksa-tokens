@@ -1,38 +1,38 @@
 {
   "none": {
-    "value": "0rem",
+    "value": "0px",
     "type": "dimension"
   },
   "sm": {
-    "value": "0.125rem",
+    "value": "2px",
     "type": "dimension"
   },
   "DEFAULT": {
-    "value": "0.25rem",
+    "value": "4px",
     "type": "dimension"
   },
   "md": {
-    "value": "0.375rem",
+    "value": "6px",
     "type": "dimension"
   },
   "lg": {
-    "value": "0.5rem",
+    "value": "8px",
     "type": "dimension"
   },
   "xl": {
-    "value": "0.75rem",
+    "value": "12px",
     "type": "dimension"
   },
   "2xl": {
-    "value": "1rem",
+    "value": "16px",
     "type": "dimension"
   },
   "3xl": {
-    "value": "1.5rem",
+    "value": "24px",
     "type": "dimension"
   },
   "full": {
-    "value": "62.438rem",
+    "value": "999px",
     "type": "dimension"
   }
 }

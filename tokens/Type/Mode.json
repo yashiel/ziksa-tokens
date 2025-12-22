@@ -15,173 +15,173 @@
   },
   "weight": {
     "thin": {
-      "value": "6.25rem",
+      "value": "100px",
       "type": "dimension"
     },
     "extralight": {
-      "value": "12.5rem",
+      "value": "200px",
       "type": "dimension"
     },
     "light": {
-      "value": "18.75rem",
+      "value": "300px",
       "type": "dimension"
     },
     "normal": {
-      "value": "25rem",
+      "value": "400px",
       "type": "dimension"
     },
     "medium": {
-      "value": "31.25rem",
+      "value": "500px",
       "type": "dimension"
     },
     "semibold": {
-      "value": "37.5rem",
+      "value": "600px",
       "type": "dimension"
     },
     "bold": {
-      "value": "43.75rem",
+      "value": "700px",
       "type": "dimension"
     },
     "extrabold": {
-      "value": "50rem",
+      "value": "800px",
       "type": "dimension"
     },
     "black": {
-      "value": "56.25rem",
+      "value": "900px",
       "type": "dimension"
     }
   },
   "size": {
     "xs": {
-      "value": "0.75rem",
+      "value": "12px",
       "type": "dimension"
     },
     "sm": {
-      "value": "0.875rem",
+      "value": "14px",
       "type": "dimension"
     },
     "base": {
-      "value": "1rem",
+      "value": "16px",
       "type": "dimension"
     },
     "lg": {
-      "value": "1.125rem",
+      "value": "18px",
       "type": "dimension"
     },
     "xl": {
-      "value": "1.25rem",
+      "value": "20px",
       "type": "dimension"
     },
     "2xl": {
-      "value": "1.5rem",
+      "value": "24px",
       "type": "dimension"
     },
     "3xl": {
-      "value": "1.875rem",
+      "value": "30px",
       "type": "dimension"
     },
     "4xl": {
-      "value": "2.25rem",
+      "value": "36px",
       "type": "dimension"
     },
     "5xl": {
-      "value": "3rem",
+      "value": "48px",
       "type": "dimension"
     },
     "6xl": {
-      "value": "3.75rem",
+      "value": "60px",
       "type": "dimension"
     },
     "7xl": {
-      "value": "4.5rem",
+      "value": "72px",
       "type": "dimension"
     },
     "8xl": {
-      "value": "6rem",
+      "value": "96px",
       "type": "dimension"
     },
     "9xl": {
-      "value": "8rem",
+      "value": "128px",
       "type": "dimension"
     }
   },
   "leading": {
     "1": {
-      "value": "1rem",
+      "value": "16px",
       "type": "dimension"
     },
     "2": {
-      "value": "1.25rem",
+      "value": "20px",
       "type": "dimension"
     },
     "3": {
-      "value": "1.5rem",
+      "value": "24px",
       "type": "dimension"
     },
     "4": {
-      "value": "1.75rem",
+      "value": "28px",
       "type": "dimension"
     },
     "5": {
-      "value": "2rem",
+      "value": "32px",
       "type": "dimension"
     },
     "6": {
-      "value": "2.25rem",
+      "value": "36px",
       "type": "dimension"
     },
     "7": {
-      "value": "2.5rem",
+      "value": "40px",
       "type": "dimension"
     },
     "8": {
-      "value": "3rem",
+      "value": "48px",
       "type": "dimension"
     },
     "9": {
-      "value": "3rem",
+      "value": "48px",
       "type": "dimension"
     },
     "10": {
-      "value": "3.75rem",
+      "value": "60px",
       "type": "dimension"
     },
     "11": {
-      "value": "4.5rem",
+      "value": "72px",
       "type": "dimension"
     },
     "12": {
-      "value": "6rem",
+      "value": "96px",
       "type": "dimension"
     },
     "13": {
-      "value": "8rem",
+      "value": "128px",
       "type": "dimension"
     }
   },
   "tracking": {
     "tighter": {
-      "value": "-0.05rem",
+      "value": "-0.8px",
       "type": "dimension"
     },
     "tight": {
-      "value": "-0.025rem",
+      "value": "-0.4px",
       "type": "dimension"
     },
     "normal": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "wide": {
-      "value": "0.025rem",
+      "value": "0.4px",
       "type": "dimension"
     },
     "wider": {
-      "value": "0.05rem",
+      "value": "0.8px",
       "type": "dimension"
     },
     "widest": {
-      "value": "0.1rem",
+      "value": "1.6px",
       "type": "dimension"
     }
   }

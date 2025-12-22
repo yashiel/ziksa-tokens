@@ -5,19 +5,19 @@
       "type": "color"
     },
     "offsetX": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "offsetY": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "radius": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "spread": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     }
   },
@@ -27,19 +27,19 @@
       "type": "color"
     },
     "offsetX": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "offsetY": {
-      "value": "0.063rem",
+      "value": "1px",
       "type": "dimension"
     },
     "radius": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "spread": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     }
   },
@@ -49,19 +49,19 @@
       "type": "color"
     },
     "offsetX": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "offsetY": {
-      "value": "0.063rem",
+      "value": "1px",
       "type": "dimension"
     },
     "radius": {
-      "value": "0.125rem",
+      "value": "2px",
       "type": "dimension"
     },
     "spread": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     }
   },
@@ -71,19 +71,19 @@
       "type": "color"
     },
     "offsetX": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "offsetY": {
-      "value": "1.563rem",
+      "value": "25px",
       "type": "dimension"
     },
     "radius": {
-      "value": "3.125rem",
+      "value": "50px",
       "type": "dimension"
     },
     "spread": {
-      "value": "-0.75rem",
+      "value": "-12px",
       "type": "dimension"
     }
   },
@@ -93,19 +93,19 @@
       "type": "color"
     },
     "offsetX": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     },
     "offsetY": {
-      "value": "0.125rem",
+      "value": "2px",
       "type": "dimension"
     },
     "radius": {
-      "value": "0.25rem",
+      "value": "4px",
       "type": "dimension"
     },
     "spread": {
-      "value": "0rem",
+      "value": "0px",
       "type": "dimension"
     }
   }
