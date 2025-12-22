@@ -1,0 +1,188 @@
+{
+  "family": {
+    "sans": {
+      "value": "Inter",
+      "type": "text"
+    },
+    "serif": {
+      "value": "Georgia",
+      "type": "text"
+    },
+    "mono": {
+      "value": "Roboto Mono",
+      "type": "text"
+    }
+  },
+  "weight": {
+    "thin": {
+      "value": "6.25rem",
+      "type": "dimension"
+    },
+    "extralight": {
+      "value": "12.5rem",
+      "type": "dimension"
+    },
+    "light": {
+      "value": "18.75rem",
+      "type": "dimension"
+    },
+    "normal": {
+      "value": "25rem",
+      "type": "dimension"
+    },
+    "medium": {
+      "value": "31.25rem",
+      "type": "dimension"
+    },
+    "semibold": {
+      "value": "37.5rem",
+      "type": "dimension"
+    },
+    "bold": {
+      "value": "43.75rem",
+      "type": "dimension"
+    },
+    "extrabold": {
+      "value": "50rem",
+      "type": "dimension"
+    },
+    "black": {
+      "value": "56.25rem",
+      "type": "dimension"
+    }
+  },
+  "size": {
+    "xs": {
+      "value": "0.75rem",
+      "type": "dimension"
+    },
+    "sm": {
+      "value": "0.875rem",
+      "type": "dimension"
+    },
+    "base": {
+      "value": "1rem",
+      "type": "dimension"
+    },
+    "lg": {
+      "value": "1.125rem",
+      "type": "dimension"
+    },
+    "xl": {
+      "value": "1.25rem",
+      "type": "dimension"
+    },
+    "2xl": {
+      "value": "1.5rem",
+      "type": "dimension"
+    },
+    "3xl": {
+      "value": "1.875rem",
+      "type": "dimension"
+    },
+    "4xl": {
+      "value": "2.25rem",
+      "type": "dimension"
+    },
+    "5xl": {
+      "value": "3rem",
+      "type": "dimension"
+    },
+    "6xl": {
+      "value": "3.75rem",
+      "type": "dimension"
+    },
+    "7xl": {
+      "value": "4.5rem",
+      "type": "dimension"
+    },
+    "8xl": {
+      "value": "6rem",
+      "type": "dimension"
+    },
+    "9xl": {
+      "value": "8rem",
+      "type": "dimension"
+    }
+  },
+  "leading": {
+    "1": {
+      "value": "1rem",
+      "type": "dimension"
+    },
+    "2": {
+      "value": "1.25rem",
+      "type": "dimension"
+    },
+    "3": {
+      "value": "1.5rem",
+      "type": "dimension"
+    },
+    "4": {
+      "value": "1.75rem",
+      "type": "dimension"
+    },
+    "5": {
+      "value": "2rem",
+      "type": "dimension"
+    },
+    "6": {
+      "value": "2.25rem",
+      "type": "dimension"
+    },
+    "7": {
+      "value": "2.5rem",
+      "type": "dimension"
+    },
+    "8": {
+      "value": "3rem",
+      "type": "dimension"
+    },
+    "9": {
+      "value": "3rem",
+      "type": "dimension"
+    },
+    "10": {
+      "value": "3.75rem",
+      "type": "dimension"
+    },
+    "11": {
+      "value": "4.5rem",
+      "type": "dimension"
+    },
+    "12": {
+      "value": "6rem",
+      "type": "dimension"
+    },
+    "13": {
+      "value": "8rem",
+      "type": "dimension"
+    }
+  },
+  "tracking": {
+    "tighter": {
+      "value": "-0.05rem",
+      "type": "dimension"
+    },
+    "tight": {
+      "value": "-0.025rem",
+      "type": "dimension"
+    },
+    "normal": {
+      "value": "0rem",
+      "type": "dimension"
+    },
+    "wide": {
+      "value": "0.025rem",
+      "type": "dimension"
+    },
+    "wider": {
+      "value": "0.05rem",
+      "type": "dimension"
+    },
+    "widest": {
+      "value": "0.1rem",
+      "type": "dimension"
+    }
+  }
+}

@@ -1,10 +1,11 @@
 {
   "tokenSetOrder": [
-    "brand/default",
-    "semantics/color",
-    "semantics/typography",
-    "semantics/layout",
-    "theme/light",
-    "theme/dark"
+    "Colors/Light",
+    "Shadow/Mode",
+    "Type/Mode",
+    "Spacing/Mode",
+    "Layout/Mode",
+    "Radius/Mode",
+    "Other/Mode"
   ]
 }
