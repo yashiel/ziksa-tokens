@@ -15,7 +15,7 @@
   "author": "Yashi El",
   "license": "ISC",
   "dependencies": {
-    "@tokens-studio/sd-transforms": "^0.14.2",
-    "style-dictionary": "^3.9.2"
+    "@tokens-studio/sd-transforms": "^2.0.3",
+    "style-dictionary": "^5.3.2"
   }
 }
